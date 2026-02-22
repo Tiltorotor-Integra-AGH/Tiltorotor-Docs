@@ -19,3 +19,15 @@ Main page - https://docs.ros.org/en/jazzy/index.html
 Main page - https://gazebosim.org/docs/harmonic/getstarted/#
 
 Tutorials subpage - https://gazebosim.org/docs/harmonic/tutorials/
+
+## ExpressLRS
+
+### Receiver
+
+RadioMaster receiver quick start - https://www.expresslrs.org/quick-start/receivers/radiomaster-rp-2400/
+
+Flight controller configuration - https://www.expresslrs.org/quick-start/receivers/configuring-fc/
+
+### Transmitter
+
+Transmitter configuration - https://www.expresslrs.org/quick-start/transmitters/tx-prep/
